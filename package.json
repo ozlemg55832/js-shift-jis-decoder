@@ -1,0 +1,17 @@
+{
+  "name": "js-shift-jis-decoder",
+  "version": "0.1.0",
+  "description": "Decodes and encodes Shift-JIS text with built-in character tables.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "dependencies": {}
+}
